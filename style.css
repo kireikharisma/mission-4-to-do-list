@@ -1,0 +1,169 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #f3f4f6;
+}
+
+.header-kiri img {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+  margin-top: 10px;
+}
+
+.header-kiri {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.profil-info-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.profil-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+.profil-info h3,
+.profil-info p {
+  margin: 0;
+}
+
+.profil-info p {
+  color: gray;
+  font-size: 14px;
+}
+
+.profil-info-group button {
+  margin-top: 6px;
+  padding: 4px 8px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.profil-info-group button:hover {
+  background-color: #0056b3;
+}
+
+.todo-form {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+}
+
+.todo-form input[type="text"] {
+  flex: 2;
+  padding: 8px;
+}
+
+.todo-form select {
+  flex: 1;
+  padding: 8px;
+}
+
+.todo-form input[type="date"] {
+  flex: 1;
+  padding: 8px;
+}
+
+.todo-form button {
+  flex: 1;
+  padding: 8px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.todo-form button:hover {
+  background-color: #0056b3;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1 px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+
+.no-todo,
+.no-done {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+}
+
+.status {
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.status.not-done {
+  color: white;
+  background-color: #e74c3c;
+}
+
+.status.progress {
+  color: white;
+  background-color: #f1c40f;
+}
+
+.status.done {
+  color: white;
+  background-color: #2ecc71;
+}
+
+.arrow-btn {
+  background-color: #fff;
+  padding: 4px 8px;
+  margin: 0 2px;
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+  transform: scale(1.05);
+}
+
+.footer-container {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 1.25rem;
+}

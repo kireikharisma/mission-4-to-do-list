@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List - Mission 4</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-kiri">
+        <img src="img/foto-profil.png" alt="foto-profil" />
+        <div class="profil-info-group">
+          <div class="profil-info">
+            <h3 id="username">Username</h3>
+            <p id="position">Position</p>
+          </div>
+          <button id="editProfileBtn" class="edit-btn">Edit Profil</button>
+        </div>
+      </div>
+      <div class="header-kanan" id="current-date"></div>
+    </header>
+    <main>
+      <form class="todo-form">
+        <input type="text" id="taskInput" placeholder="Add new task here ..." />
+        <select id="prioritySelect">
+          <option value="Low">Low</option>
+          <option value="Medium">Medium</option>
+          <option value="High">High</option>
+        </select>
+        <input type="date" id="dateInput" />
+        <button type="button" onclick="validateForm();" id="addTaskBtn">
+          + Add ToDo
+        </button>
+      </form>
+      <section class="todo-list">
+        <h2>To Do List</h2>
+        <div id="todo-list"></div>
+        <button class="delete-btn" onClick="clearTodos()">Delete All</button>
+      </section>
+      <section class="done-list">
+        <h2>Done List</h2>
+        <div id="done-list"></div>
+        <button class="delete-btn" onClick="clearDone()">Delete All</button>
+      </section>
+    </main>
+    <footer class="footer-container">
+      <p class="text-center text-gray-500 mt-5">
+        © 2025 To Do List Application
+      </p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
